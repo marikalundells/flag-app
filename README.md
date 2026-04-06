@@ -24,14 +24,18 @@ Det här projektet är en React-app som hämtar data från REST Countries API oc
 
 ## Hur projektet fungerar
 
-Appen hämtar data från REST Countries API och visar alla länder på startsidan.
-Användaren kan söka efter ett land eller filtrera länder efter region.
-När man klickar på ett land öppnas en detaljsida med mer information, till exempel befolkning, region, språk, valutor och grannländer.
+Appen hämtar data från REST Countries API och visar alla länder på startsidan. Användaren kan söka efter ett land eller filtrera länder efter region. När man klickar på ett land öppnas en detaljsida med mer information, till exempel befolkning, region, språk, valutor och grannländer.
 
 ## Installation
 
-1. Klona projektet
-2. Installera dependencies
+1. Klona projektet:
+```bash
+git clone https://github.com/marikalundells/flag-app.git
+2. Installera dependencies:
 npm install
-3. Starta projektet
+3. Starta projektet:
 npm run dev
+
+Deploy
+Live version:
+https://marikalundells-flagg-app.netlify.app
