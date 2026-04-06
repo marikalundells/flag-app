@@ -1,0 +1,17 @@
+.search-input {
+  padding: 0.875rem 1.5rem;
+  width: 100%;
+  max-width: 480px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  font-size: 0.875rem;
+  font-family: inherit;
+  box-shadow: var(--shadow);
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--placeholder-color);
+}
