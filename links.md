@@ -1,7 +1,7 @@
 # Links
 
 ## GitHub Repository
-[Lägg till din GitHub-länk här]
+https://github.com/marikalundells/flag-app
 
 ## Deployed Project
-[Lägg till din Netlify/deployed länk här]
+https://marikalundells-flagg-app.netlify.app
